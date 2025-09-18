@@ -1,0 +1,18 @@
+{
+  "posts": [
+    {
+      "id": 1,
+      "title": "Markdown Demo",
+      "image": "https://via.placeholder.com/100",
+      "content": "# Giới thiệu\nĐây là **Markdown**:\n- Gạch đầu dòng\n- *In nghiêng*\n- ~~Gạch bỏ~~\n\n[Đi tới Google](https://google.com)",
+      "status": "Đã xuất bản"
+    },
+    {
+      "id": 2,
+      "title": "Bài viết thường",
+      "image": "https://via.placeholder.com/100/ff0000",
+      "content": "Nội dung bài viết này chỉ là plain text",
+      "status": "Chặn"
+    }
+  ]
+}
